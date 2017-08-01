@@ -39,10 +39,10 @@ public enum Browser {
 	 */
 	SAFARI (BrowserType.SAFARI);
 
-	private final String browser;
+	private final String name;
 
-	private Browser (final String browser) {
-		this.browser = browser;
+	private Browser (final String name) {
+		this.name = name;
 	}
 
 	/**
@@ -51,6 +51,6 @@ public enum Browser {
 	 * @return the browser
 	 */
 	public String getBrowser () {
-		return this.browser;
+		return this.name;
 	}
 }
