@@ -15,38 +15,17 @@
  */
 package com.github.wasiqb.coteafs.appium.config;
 
-import io.appium.java_client.remote.MobilePlatform;
-
 /**
  * @author wasiq.bhamla
- * @since 12-Apr-2017 8:34:59 PM
+ * @since Aug 1, 2017 3:56:25 PM
  */
 public enum DeviceType {
 	/**
-	 * Android Device.
+	 * Indicates real device.
 	 */
-	ANDROID (MobilePlatform.ANDROID),
+	REAL,
 	/**
-	 * iOS Device.
+	 * Indicates simulator / emulators.
 	 */
-	IOS (MobilePlatform.IOS),
-	/**
-	 * Windows Device.
-	 */
-	WINDOWS (MobilePlatform.WINDOWS);
-
-	private final String name;
-
-	private DeviceType (final String name) {
-		this.name = name;
-	}
-
-	/**
-	 * @author wasiq.bhamla
-	 * @since 24-Apr-2017 9:17:44 PM
-	 * @return the name
-	 */
-	public String getName () {
-		return this.name;
-	}
+	SIMULATOR;
 }
