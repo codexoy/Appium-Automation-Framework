@@ -15,13 +15,11 @@
  */
 package com.github.wasiqb.coteafs.appium.error;
 
-import com.github.wasiqb.coteafs.error.CoteafsError;
-
 /**
  * @author wasiq.bhamla
  * @since 03-Jun-2017 3:44:40 PM
  */
-public class DeviceElementNameNotFoundError extends CoteafsError {
+public class DeviceElementNameNotFoundError extends CoteafsAppiumError {
 	private static final long serialVersionUID = -7772079377357876689L;
 
 	/**
