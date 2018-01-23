@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.github.wasiqb.coteafs.appium.android.expense.activities;
+package com.github.wasiqb.coteafs.appium.android.vodqa.activities;
 
 import org.openqa.selenium.By;
 
@@ -23,15 +23,15 @@ import com.github.wasiqb.coteafs.appium.device.DeviceElement;
 
 /**
  * @author wasiq.bhamla
- * @since Oct 23, 2017 3:43:56 PM
+ * @since Jan 23, 2018 8:54:51 PM
  */
-public class ListActivity extends AndroidActivity {
+public class MainActivity extends AndroidActivity {
 	/**
 	 * @author wasiq.bhamla
-	 * @since Oct 23, 2017 3:43:56 PM
+	 * @since Jan 23, 2018 8:54:51 PM
 	 * @param device
 	 */
-	public ListActivity (final AndroidDevice device) {
+	public MainActivity (final AndroidDevice device) {
 		super (device);
 	}
 
@@ -41,32 +41,11 @@ public class ListActivity extends AndroidActivity {
 	 */
 	@Override
 	protected DeviceElement prepare () {
-		final DeviceElement main = DeviceElement.create ("Main")
-			.using (By.id ("android:id/content"));
+		final DeviceElement main = DeviceElement.create ("Main");
 
-		final DeviceElement tabs = DeviceElement.create ("Tabs")
+		DeviceElement.create ("Back")
 			.parent (main)
-			.using (By.id ("android:id/tabs"));
-
-		DeviceElement.create ("ThisWeek")
-			.parent (tabs)
-			.using (By.className ("android.widget.RelativeLayout"));
-		DeviceElement.create ("ThisMonth")
-			.parent (tabs)
-			.index (1)
-			.using (By.className ("android.widget.RelativeLayout"));
-		DeviceElement.create ("ThisYear")
-			.parent (tabs)
-			.index (2)
-			.using (By.className ("android.widget.RelativeLayout"));
-		DeviceElement.create ("All")
-			.parent (tabs)
-			.index (3)
-			.using (By.className ("android.widget.RelativeLayout"));
-
-		final DeviceElement tabContent = DeviceElement.create ("List")
-			.parent (main)
-			.using (By.id ("com.vinsol.expensetracker:id/expense_listing_listview"));
+			.using (By.linkText ("Native View Demo"));
 
 		return main;
 	}

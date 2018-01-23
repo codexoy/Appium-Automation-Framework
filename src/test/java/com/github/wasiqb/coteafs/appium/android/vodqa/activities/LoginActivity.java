@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.github.wasiqb.coteafs.appium.android.expense.activities;
+package com.github.wasiqb.coteafs.appium.android.vodqa.activities;
 
 import org.openqa.selenium.By;
 
@@ -23,15 +23,15 @@ import com.github.wasiqb.coteafs.appium.device.DeviceElement;
 
 /**
  * @author wasiq.bhamla
- * @since Oct 23, 2017 2:57:33 PM
+ * @since Jan 22, 2018 8:51:26 PM
  */
-public class DashboardActivity extends AndroidActivity {
+public class LoginActivity extends AndroidActivity {
 	/**
 	 * @author wasiq.bhamla
-	 * @since Oct 23, 2017 2:57:33 PM
+	 * @since Jan 22, 2018 8:51:27 PM
 	 * @param device
 	 */
-	public DashboardActivity (final AndroidDevice device) {
+	public LoginActivity (final AndroidDevice device) {
 		super (device);
 	}
 
@@ -41,22 +41,17 @@ public class DashboardActivity extends AndroidActivity {
 	 */
 	@Override
 	protected DeviceElement prepare () {
-		final DeviceElement main = DeviceElement.create ("Main")
+		final DeviceElement main = DeviceElement.create ("LoginScreen")
 			.using (By.id ("android:id/content"));
-
-		DeviceElement.create ("HomeList")
-			.parent (main)
-			.using (By.id ("com.vinsol.expensetracker:id/home_listview"));
-		DeviceElement.create ("Text")
-			.parent (main)
-			.using (By.id ("com.vinsol.expensetracker:id/home_text"));
-		DeviceElement.create ("Favorites")
-			.parent (main)
-			.using (By.id ("com.vinsol.expensetracker:id/home_favorite"));
-		DeviceElement.create ("Graph")
-			.parent (main)
-			.using (By.id ("com.vinsol.expensetracker:id/main_graph"));
-
+		DeviceElement.create ("UserName")
+			.using (By.id ("username"))
+			.parent (main);
+		DeviceElement.create ("Password")
+			.using (By.id ("password"))
+			.parent (main);
+		DeviceElement.create ("Login")
+			.using (By.id ("login"))
+			.parent (main);
 		return main;
 	}
 }
