@@ -17,42 +17,31 @@ package com.github.wasiqb.coteafs.appium.device;
 
 /**
  * @author wasiq.bhamla
- * @since Oct 20, 2017 7:38:49 PM
+ * @since Jan 31, 2018 2:50:44 PM
  */
-public enum SwipeDistance {
+public enum SwipeStartPosition {
 	/**
-	 * Full distance from touch point to border of screen or element.
+	 * Start from bottom border.
 	 */
-	FULL (1.0),
-	/**
-	 * Half distance from touch point to border of screen or element.
-	 */
-	HALF (0.5),
-	/**
-	 * 1/4th distance from touch point to border of screen or element.
-	 */
-	QUARTER (0.25),
-	/**
-	 * 3/4th distance from touch point to border of screen or element.
-	 */
-	THREE_QUARTER (0.75);
-
-	private final double distance;
+	BOTTOM,
 
 	/**
-	 * @author wasiq.bhamla
-	 * @since Oct 20, 2017 7:39:15 PM
+	 * Start from center.
 	 */
-	private SwipeDistance (final double distance) {
-		this.distance = distance;
-	}
+	CENTER,
 
 	/**
-	 * @author wasiq.bhamla
-	 * @since Oct 20, 2017 7:40:20 PM
-	 * @return the distance
+	 * Start from left border.
 	 */
-	public double getDistance () {
-		return this.distance;
-	}
+	LEFT,
+
+	/**
+	 * Start from right border
+	 */
+	RIGHT,
+
+	/**
+	 * Start from top border.
+	 */
+	TOP;
 }
