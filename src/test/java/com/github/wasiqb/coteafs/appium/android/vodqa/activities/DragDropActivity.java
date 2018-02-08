@@ -43,6 +43,9 @@ public class DragDropActivity extends DefaultActivity {
 	protected DeviceElement prepare () {
 		final DeviceElement main = super.prepare ();
 
+		DeviceElement.create ("Success")
+			.parent (main)
+			.using (By.id ("success"));
 		DeviceElement.create ("DropZone")
 			.parent (main)
 			.waitStrategy (WaitStrategy.ENABLED)
